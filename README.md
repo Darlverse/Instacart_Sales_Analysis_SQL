@@ -222,23 +222,18 @@ Personal Care recorded the highest profit at *$4,169,483, while Household record
 Based on the findings from the analysis, the following recommendations could help inform Instacart’s sales and inventory decisions:
 
 1.	Prioritise top-performing products: Monitor the availability of high-revenue products, such as Apple Cinnamon Cheerios Cereal, to help maintain consistent product availability.
-2.	Plan for weekday demand patterns: Consider Sunday purchasing trends when planning inventory and promotional activities for chocolate products.
-3.	Review departmental profitability: Pay particular attention to departments with lower profits among those exceeding the $15 million revenue threshold, such as Household, to identify opportunities for improving profitability.
-4.	Evaluate seasonal sales patterns: Use Christmas Day sales results to better understand departmental demand during the holiday period, including the relatively low ranking of alcoholic products.
-5.	Monitor annual profitability: Examine the factors contributing to the strong profit recorded in 2020 and assess whether similar performance patterns can be sustained.
-6.	Use purchasing recency to guide product monitoring: Track the frequency and timing of cheese purchases to better understand demand patterns over time.
-7.	Align inventory planning with purchase times: Consider the 3:00 PM peak in alcohol sales when planning product availability and promotional timing.
-8.	Review bread sales across reporting periods: Use the Q2 and Q3 2016 revenue result as a reference point for examining bread sales across other periods.
-9.	Monitor nighttime purchasing patterns: Consider the purchase quantities of the three leading nighttime products when planning inventory for evening demand.
-10.	Track juice revenue performance: Continue monitoring juice product revenue to understand its contribution to overall sales and identify opportunities for further analysis.
+2.	Review departmental profitability: Pay particular attention to departments with lower profits among those exceeding the $15 million revenue threshold, such as Household, to identify opportunities for improving profitability.
+3.	Monitor annual profitability: Examine the factors that contributed to the strong profit recorded in 2020 and assess whether similar performance patterns can be sustained.
+4.	Align inventory planning with purchase times: Consider the 3:00 PM peak in alcohol sales when planning product availability and promotional timing.
+5.	Monitor nighttime purchasing patterns: Consider the purchase quantities of the three leading nighttime products when planning inventory for evening demand.
 
 
 
 ## Conclusion
-This project applied SQL and PostgreSQL to explore Instacart’s sales and product performance across the dataset’s reporting period.
+I applied SQL and PostgreSQL to explore Instacart’s sales and product performance across the dataset’s reporting period in this project.
 The analysis provided insights into top-performing products, departmental profitability, sales patterns, purchasing behaviour, order timing, and revenue trends.
 Through the ten business questions, the project demonstrated how SQL can be used to investigate business problems, analyse relational data, and extract meaningful insights to support business decisions.
-It also strengthened practical skills in database creation, table relationships, querying, joining, filtering, aggregation, and date and time-based analysis using PostgreSQL.
+It also strengthened my practical skills in database creation, table relationships, querying, joining, filtering, aggregation, and date and time-based analysis using PostgreSQL.
 
 
 
