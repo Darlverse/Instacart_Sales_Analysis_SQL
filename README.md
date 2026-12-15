@@ -44,7 +44,7 @@ The Entity Relationship Diagram (ERD) below illustrates the database structure a
 
 The complete SQL script used for this project is available below. It contains the database table creation statements and all ten analytical queries.  
 
-[View Complete SQL Script](SQL_Scripts/instacart_queries.sql)
+[View Complete SQL Script](SQL_Scripts/Instacart_queries.sql)
 
 ## SQL Analysis and key Findings
 
